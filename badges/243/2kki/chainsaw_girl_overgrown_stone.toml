@@ -1,0 +1,13 @@
+[badge]
+map = 1773
+points = 15
+art = "mycringeswag7"
+secret = true
+
+[conditions]
+default = "M1773 S9=ON"
+
+[lang.en]
+name = "Crime and Punishment"
+description = "Hidden away yet still fearsome, the girl turns the wheel of karma back to you."
+condition = "Attempt to chainsaw the girl in Overgrown Stone Area subarea of Spear Tribe World"

@@ -1,0 +1,14 @@
+[badge]
+animated = true
+map = 4100
+points = 0
+art = "#NA"
+hidden = true
+
+[conditions]
+default = "M4100 Picture='ic_rika'"
+
+[lang.en]
+name = "Dead figure among the snow"
+description = "In a place where blizzard never ends and the sun never shines, a girl is still alive yet severely injured"
+condition = "Interact with the girl in the Arctic"

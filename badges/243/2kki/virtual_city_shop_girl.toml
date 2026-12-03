@@ -1,0 +1,15 @@
+[badge]
+animated = true
+map = 1899
+points = 15
+art = "Kantyo & awoaa"
+
+[conditions]
+requirements = "virtual_city_shop_girl_a OR virtual_city_shop_girl_b"
+virtual_city_shop_girl_a = "M1899 E327"
+virtual_city_shop_girl_b = "M1899 E328"
+
+[lang.en]
+name = "Static Daydream"
+description = "Flicker, fade, repeat."
+condition = "Interact with the girl in Virtual City's shop area"
