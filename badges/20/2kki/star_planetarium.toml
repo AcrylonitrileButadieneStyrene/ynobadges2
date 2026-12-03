@@ -25,7 +25,7 @@ condition = "Planetarium에서 \"별빛 하늘\"(Starry Sky) 이벤트를 감상
 condition = "Veja o \"Starry Sky Event\" em Planetarium."
 
 [lang.ru]
-condition = "Просмотрите событие \"Звёздного неба\" в Planetarium."
+condition = "Просмотрите событие \"Звёздное небо\" в Planetarium."
 
 [lang.vt]
 condition = "Ngắm bầu trời đầy sao ở Planetarium"

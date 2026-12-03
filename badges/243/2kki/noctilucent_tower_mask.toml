@@ -1,0 +1,14 @@
+[badge]
+animated = true
+map = 3475
+points = 20
+art = "somsnosna"
+secret = true 
+
+[conditions]
+default = "M3475 V3930=501300"
+
+[lang.en]
+name = "Underneath the Moonlight"
+description = "I would traverse heaven and hell just to see you again."
+condition = "Obtain the mask in Noctilucent Tower after chainsawing the Blue-Haired Girl in Moonlit Pier "

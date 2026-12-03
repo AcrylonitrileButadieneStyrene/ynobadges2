@@ -1,0 +1,12 @@
+[badge]
+map = 4476
+points = 15
+art = "Rollenets & Sylvonis"
+
+[conditions]
+default = "M4476 X=47:58 Y=155:160"
+
+[lang.en]
+name = "Until we are moons of Jupiter"
+description = "Floating in the milky way... Anticipating our next birthday cakes"
+condition = "See the Girl in Triadic Cosmos"
