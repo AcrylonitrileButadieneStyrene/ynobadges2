@@ -1,0 +1,12 @@
+[badge]
+map = 3369
+points = 10
+art = "3vrs"
+
+[conditions]
+default = "M3369"
+
+[lang.en]
+name = "Order Up"
+description = "First bun, then patty…"
+condition = "Visit Burger Joint"

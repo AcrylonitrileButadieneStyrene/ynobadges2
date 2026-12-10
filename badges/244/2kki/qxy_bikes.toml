@@ -1,0 +1,18 @@
+[badge]
+animated = true
+points = 20
+art = "#NA"
+
+[badge.map] 
+id = 1873
+secret = true
+
+[conditions]
+requirements = "qxy_bike_1 AND qxy_bike_2"
+qxy_bike_1 = "M1873 X=18:28 Y=0:6"
+qxy_bike_2 = "M1915 X=36:46 Y=37:43" 
+
+[lang.en]
+name = "The Lost Soul"
+description = "Pray for the friend we have already lost"
+condition = "See the bicycles in Smooth Coastline and Pure White Lands"

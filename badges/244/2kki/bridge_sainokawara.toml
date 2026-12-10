@@ -1,0 +1,13 @@
+[badge]
+animated = true
+map = 1913
+points = 15
+art = "Takofussen"
+
+[conditions]
+default = "M1913 X=114:125 Y=95:10"
+
+[lang.en]
+name = "Hymn to Jizo"
+description = "Crossing a dry riverbed of sorrow, the pale bridge stands."
+condition = "See the bridge in Sai no Kawara"

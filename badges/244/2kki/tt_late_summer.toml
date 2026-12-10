@@ -1,0 +1,17 @@
+[badge]
+group = "3_tt"
+animated = true
+map = 3539
+points = 30
+art = "VoxSilentii"
+
+[badge.attributes]
+time_limit = 510
+
+[conditions]
+default = "M3539 TimeTrial"
+
+[lang.en]
+name = "Summer Solstice"
+description = "Soft wind moves the fields/ Butterflies fly without care/ Summer calls to you"
+condition = "Visit late summer in {TIME} or less in Time Trial Mode"
