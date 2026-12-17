@@ -1,13 +1,12 @@
 [badge]
-animated = true
 map = 33
 points = 10
-art = "Risena"
+art = "Kantyo"
 
 [conditions]
 default = "M108 S23=ON"
 
 [lang.en]
-name = "Lights adorning the early summer night"
-description = "It's dark in here, please bring a light source."
+name = "A Flicker Against the Blue"
+description = "One little light, an endless sea of blue."
 condition = "Use the Light Bug Effect in the passageway from Deep Forest A to Plush Grave"
