@@ -1,0 +1,13 @@
+[badge]
+animated = true
+map = 698
+points = 10
+art = "yukicao"
+
+[conditions]
+default = "M698"
+
+[lang.en]
+name = "Konpeito!"
+description = "Is stepped-on candy edible…?"
+condition = "Visit Candy World"

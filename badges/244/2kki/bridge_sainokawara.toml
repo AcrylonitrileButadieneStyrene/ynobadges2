@@ -2,10 +2,10 @@
 animated = true
 map = 1913
 points = 15
-art = "Takofussen"
+art = "Takofuusen"
 
 [conditions]
-default = "M1913 X=114:125 Y=95:10"
+default = "M1913 X=114:125 Y=0:10"
 
 [lang.en]
 name = "Hymn to Jizo"

@@ -1,0 +1,14 @@
+[badge]
+animated = true
+map = 94
+points = 15
+art = "#NA"
+secret = true 
+
+[conditions]
+default = "M94 V9=2"
+
+[lang.en]
+name = "Painting Of Firefly"
+description = "Hurt me Hurt me Hurt me!"
+condition = "Use the Axe on the Mechanical Bug in Streetlight Wetlands"

@@ -1,0 +1,13 @@
+[badge]
+animated = true 
+map = 74
+points = 15
+art = "#NA"
+
+[conditions]
+default = "M74 X=16:33 Y=42:53"
+
+[lang.en]
+name = "Eyes Of Rain"
+description = "Error! Cannot be reached!!!"
+condition = "See the chaser in Ramparts"

@@ -1,0 +1,12 @@
+[badge]
+map = 4501
+points = 10
+art = "doll"
+
+[conditions]
+default = "M4501 X=36:66 Y=118:131"
+
+[lang.en]
+name = "On the Clock"
+description = "Do you think they get breaks?"
+condition = "See one of the sweeping robots in Morning Shift"

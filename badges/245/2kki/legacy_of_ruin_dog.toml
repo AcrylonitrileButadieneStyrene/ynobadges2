@@ -1,0 +1,21 @@
+[badge]
+animated = true
+map = 2561 # different display map to condition map
+points = 15
+art = "emocore"
+secret = true
+
+[conditions]
+requirements = "legacy_of_ruin_dog_a OR legacy_of_ruin_dog_b OR legacy_of_ruin_dog_c OR legacy_of_ruin_dog_d OR legacy_of_ruin_dog_e OR legacy_of_ruin_dog_f OR legacy_of_ruin_dog_g"
+legacy_of_ruin_dog_a = "M3531 E12"
+legacy_of_ruin_dog_b = "M3531 E11"
+legacy_of_ruin_dog_c = "M3531 E10"
+legacy_of_ruin_dog_d = "M3531 E8"
+legacy_of_ruin_dog_e = "M3531 E7"
+legacy_of_ruin_dog_f = "M3531 E6"
+legacy_of_ruin_dog_g = "M3531 E88"
+
+[lang.en]
+name = "Hey Dog.."
+description = " I like this room.. It's very comforting unlike everything else outside."
+condition = "Find the dog in Legacy of Ruin"
