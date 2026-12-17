@@ -1,0 +1,14 @@
+[badge]
+animated = true
+map = 1912
+points = 15
+art = "#NA"
+secret = true 
+
+[conditions]
+default = "M1912 S192=ON"
+
+[lang.en]
+name = "Blood Veins Popping Out Of Your Heart"
+description = "Now her soul have popped and gone"
+condition = "Use the Teru Teru Bozu effect in Infinitesimal"

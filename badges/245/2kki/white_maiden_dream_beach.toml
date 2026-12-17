@@ -1,0 +1,13 @@
+[badge]
+animated = true
+map = 397
+points = 15
+art = "yukicao"
+
+[conditions]
+default = "M397 S3704=ON"
+
+[lang.en]
+name = "The one I long for is on the sea’s edge"
+description = "Don’t go——! How can I live without you!"
+condition = "Equip the child effect and intereact with the White Maiden in Dream Beach"

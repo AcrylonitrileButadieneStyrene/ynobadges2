@@ -1,11 +1,13 @@
 [badge]
+animated = true
 map = 1915
 points = 15
-art = ""
+art = "#NA"
 
 [conditions]
 default = "M1915 X=99:115 Y=77:89"
 
 [lang.en]
-name = "Castle on The Coast"
+name = "Castle Heart Dust"
+description = "Even in the dust, the memory is still there to comfort us"
 condition = "Find the sand castle in Smooth Coastline"
