@@ -3,7 +3,7 @@ group = "4_ch"
 animated = true
 map = 1821
 points = 30
-art = "Zaakarias & Canio & Denji9099 & Anju & Amamo & 2da & w"
+art = "Zaakarias & Canio & denji9099 & Anju & Amamo & 2da & w"
 
 [conditions]
 requirements = "hat_nexus_c_v_1 AND hat_nexus_c_v_3 AND hat_nexus_c_v_4 AND hat_nexus_c_v_5 AND hat_nexus_c_v_6 AND hat_nexus_c_v_7 AND hat_nexus_c_v_8 AND hat_nexus_c_v_9 AND hat_nexus_c_v_10 AND hat_nexus_c_v_11 AND hat_nexus_c_v_12 AND hat_nexus_c_v_13 AND hat_nexus_c_v_14 AND hat_nexus_c_v_15 AND hat_nexus_c_v_16 AND hat_nexus_c_v_17"
