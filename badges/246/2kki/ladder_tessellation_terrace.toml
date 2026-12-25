@@ -1,0 +1,14 @@
+[badge]
+animated = true
+map = 1900
+points = 15
+art = "Canio & Anju"
+secret = true
+
+[conditions]
+default = "M1900 E101"
+
+[lang.en]
+name = "Shattered Spasms"
+description = "The edge of a resonant dream hides the result of an impossible dream..."
+condition = "Go down a ladder to the white void in Tessellation Terrace subarea"

@@ -1,0 +1,14 @@
+[badge]
+map = 2434
+points = 15
+art = "mythicalunarian"
+
+[conditions]
+requirements = "raincoat_person_1 OR raincoat_person_2"
+raincoat_person_1 = "M2434 X=28:28 Y=38:38 S128=ON"  # Glasses
+raincoat_person_2 = "M2434 X=28:28 Y=38:38 S196=ON" # Crossing
+
+[lang.en]
+name = "Little Lightmares"
+description = "Wrong game, same raincoat."
+condition = "See the blue-haired person in the raincoat in Blue Yellow Maze"
