@@ -1,7 +1,7 @@
 [badge]
 map = 1862
 points = 10
-art = "Volta & aronek"
+art = "volta & aronek"
 secret = true # optional
 
 [conditions]
