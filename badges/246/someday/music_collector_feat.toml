@@ -1,0 +1,14 @@
+[badge]
+animated = true
+map = 292
+points = 0
+art = "#NA"
+hidden = true
+
+[conditions]
+default = "M292"
+
+[lang.en]
+name = "Introspection.exe"
+description = "My playlist is finally done!!!"
+condition = "Obtain the Music Collector feat by unlocking all music and visit the hidden folder in Computer World"

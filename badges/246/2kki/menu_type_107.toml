@@ -1,0 +1,12 @@
+[badge]
+map = 4037
+points = 25
+art = "mythicalunarian"
+
+[conditions]
+default = "M4037 X=102:119 Y=0:14 S847=ON"
+
+[lang.en]
+name = "Votum's Solace"
+description = "\"Within crumbling stone, a relic still cradles the warmth of an ancient vow.\""
+condition = "Obtain the menu type 107. If you have already unlocked it, return where it can be found in Abyss."
