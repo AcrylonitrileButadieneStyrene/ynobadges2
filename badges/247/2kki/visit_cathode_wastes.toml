@@ -1,0 +1,13 @@
+[badge]
+animated = true
+map = 4144
+points = 15
+art = "Rollenets & Sylvonis"
+
+[conditions]
+default = "M4144"
+
+[lang.en]
+name = "Solitary Dream"
+description = "Surrounded by endless static, countless voices hide within the interference"
+condition = "Visit Cathode Wastes"

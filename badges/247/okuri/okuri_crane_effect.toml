@@ -1,0 +1,12 @@
+[badge]
+map = 11
+points = 10
+art = "#NA"
+
+[conditions]
+default = "M11 S161=ON"
+
+[lang.en]
+name = "Wings of Freedom"
+description = "Peacefully Gone"
+condition = "Obtain the Crane effect. If you have already unlocked it, return where it can be found in Reed Bed"
