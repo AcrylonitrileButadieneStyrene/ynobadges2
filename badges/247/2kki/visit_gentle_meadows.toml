@@ -1,0 +1,12 @@
+[badge]
+map = 2304
+points = 10
+art = "tophat"
+
+[conditions]
+default = "M2304"
+
+[lang.en]
+name = "Meadow Days"
+description = "Let's frolick in the fields together."
+condition = "Visit Gentle Meadows"

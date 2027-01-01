@@ -1,0 +1,13 @@
+[badge]
+animated = true 
+map = 1900
+points = 15
+art = "DreamBird"
+
+[conditions]
+default = "M1900 X=0:47 Y=86:89"
+
+[lang.en]
+name = "A Residence from Afar"
+description = "The exact architecture has long been forgotten, and photographic memories wash away with time"
+condition = "Visit the cityscape of Tesselation Terrace"

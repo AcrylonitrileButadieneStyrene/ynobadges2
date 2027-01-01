@@ -1,0 +1,14 @@
+[badge]
+animated = true 
+map = 1606
+points = 20
+art = "#NA"
+secret = true
+
+[conditions]
+default = "M1606 X=95:107 Y=8:14"
+
+[lang.en]
+name = "Timeout Zone"
+description = "Play a stupid game to win a stupid prize"
+condition = "Enter the TV area of Domino Maze"

@@ -5,8 +5,8 @@ art = "mythicalunarian"
 
 [conditions]
 requirements = "raincoat_person_1 OR raincoat_person_2"
-raincoat_person_1 = "M2434 X=28:28 Y=38:38 S128=ON"  # Glasses
-raincoat_person_2 = "M2434 X=28:28 Y=38:38 S196=ON" # Crossing
+raincoat_person_1 = "M2434 X=28:38 Y=28:38 S128=ON"  # Glasses
+raincoat_person_2 = "M2434 X=28:38 Y=28:38 S196=ON" # Crossing
 
 [lang.en]
 name = "Little Lightmares"

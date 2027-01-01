@@ -1,0 +1,21 @@
+[badge]
+animated = true 
+points = 25
+art = "#NA"
+
+[badge.map]
+id = 523
+secret = true
+
+[conditions]
+requirements = "drink_forest_pier AND drink_travel_hotel"
+# will copy and paste both in manually
+
+[lang.en]
+name = "Refreshment Water"
+description = "1..2..3... YOOO!!!"
+condition = "Buy a soda from the vending machine and drink it on the bench in Forest Pier and on Travel Hotel's balcony"
+
+[lang.en.checkbox] 
+drink_forest_pier = "Forest Pier"
+drink_travel_hotel = "Travel Hotel's balcony"

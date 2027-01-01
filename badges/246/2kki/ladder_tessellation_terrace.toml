@@ -6,7 +6,7 @@ art = "Canio & Anju"
 secret = true
 
 [conditions]
-default = "M1900 E101"
+default = "M1900 E101 INDIRECT"
 
 [lang.en]
 name = "Shattered Spasms"

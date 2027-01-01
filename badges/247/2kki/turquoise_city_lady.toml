@@ -1,0 +1,15 @@
+[badge]
+animated = true
+map = 3114
+points = 15
+art = "Canio"
+
+[conditions]
+requirements = "turquoise_lady_cityscape_1 AND turquoise_lady_cityscape_2"
+turquoise_lady_cityscape_1 = "M3114 X=45:62 Y=60:69 S2=ON"
+turquoise_lady_cityscape_2 = "M3114 X=45:62 Y=60:69 S162=ON"
+
+[lang.en]
+name = "Cheri Cheri Lady"
+description = "Lady in a world with turquoise rooftops"
+condition = "Find the lady in turquoise clothes and use the Teru Teru Bōzu and Telephone effects near her in Turquoise Cityscape"

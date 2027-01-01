@@ -1,0 +1,14 @@
+[badge]
+animated = true
+map = 1153
+points = 15
+art = "Canio"
+secret = true 
+
+[conditions]
+default = "M1153 X=37:40 Y=51:54 V72>=6"
+
+[lang.en]
+name = "Candleman"
+description = "A final spark fades, revealing a secret horizon."
+condition = "Use the Teru Teru Bōzu effect on the Candleman in Complex"
